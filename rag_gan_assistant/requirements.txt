@@ -1,0 +1,23 @@
+# Pinned versions inferred from rag_gan_env and common compatible releases.
+# Run `pip freeze > requirements.txt` inside your virtualenv to capture exact installed versions.
+
+numpy==2.2.6
+scipy==1.16.2
+google-generativeai==0.8.5
+diffusers==0.35.1
+accelerate==1.10.1
+torch==2.2.0
+transformers==4.34.0
+faiss-cpu==1.8.5
+streamlit==1.26.0
+beautifulsoup4==4.13.5
+requests==2.31.0
+pandas==2.2.2
+scikit-learn==1.4.0
+anyio==4.10.0
+attrs==25.3.0
+certifi==2025.8.3
+click==8.3.0
+colorama==0.4.6
+cryptography==46.0.1
+typing_extensions
